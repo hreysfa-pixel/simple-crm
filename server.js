@@ -28,6 +28,10 @@ contacts.push(newContact);
 res.status(201).json(newContact);
 });
 
+app.get("/contacts", (req, res) => {
+  res.json(contacts);
+});
+
 app.listen(PORT, () => {
   console.log('Server running at http://localhost:${PORT}');
 });
